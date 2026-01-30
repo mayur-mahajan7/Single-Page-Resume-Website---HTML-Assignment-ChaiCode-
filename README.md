@@ -46,5 +46,3 @@ This project demonstrates proper use of HTML elements to structure a resume layo
 ## Here's the live link of the page
 
 LINK -> https://single-page-resume-website.netlify.app/
-
-Just tell me 👍
